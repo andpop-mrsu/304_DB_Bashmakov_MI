@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 24px;
+}
+
+table {
+    border-collapse: collapse;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+th, td {
+    border: 1px solid #444;
+    padding: 6px 10px;
+}
+
+th {
+    background: #e8e8e8;
+}
+
+.error {
+    color: #b00020;
+    font-weight: bold;
+}
+
+.form-box {
+    margin-top: 16px;
+}
+
+.form-box label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-box input[type="text"],
+.form-box input[type="date"],
+.form-box select {
+    margin-bottom: 12px;
+    padding: 3px;
+}
+
+.form-box input[type="text"] {
+    width: 250px;
+}
+
+.form-box select {
+    max-width: 100%;
+}
+
+.info {
+    margin-bottom: 16px;
+}
+
+.btn {
+    margin-right: 10px;
+}
+
+.cancel {
+    margin-left: 10px;
+}
+
+.delete {
+    color: #b00020;
+}
+
+button {
+    cursor: pointer;
+}
